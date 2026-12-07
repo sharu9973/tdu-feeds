@@ -2,10 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://s21rd.github.io/tdu-feeds/index.html</id>
     <title>TDU Feeds</title>
-    <updated>2026-12-07T03:56:09.344Z</updated>
+    <updated>2026-12-07T14:35:21.079Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://s21rd.github.io/tdu-feeds/index.html"/>
     <link rel="self" href="https://s21rd.github.io/tdu-feeds/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[「JSAライブラリサーバ」のリニューアルのお知らせ]]></title>
+        <id>https://www.mrcl.dendai.ac.jp/mrcl/?p=29425</id>
+        <link href="https://www.mrcl.dendai.ac.jp/mrcl/2026/12/07/jsa-standards-plus_20261207/"/>
+        <updated>2026-12-07T07:57:36.000Z</updated>
+        <summary type="html"><![CDATA[日本規格協会（JSA）が提供する、JIS規格（日本産業規格）をオンライン上で検索・閲覧できるデータベース「JSAライブラリサーバ」は、2026年12月7日に全面リニューアルされ、サービス名称が「JSA Standards […]
+「JSAライブラリサーバ」のリニューアルのお知らせ first appeared on 総合メディアセンター.]]></summary>
+        <author>
+            <name>小此木俊宏</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MATLAB機械学習入門セミナー開催のお知らせ（12/18開催）]]></title>
+        <id>https://www.mrcl.dendai.ac.jp/mrcl/?p=29419</id>
+        <link href="https://www.mrcl.dendai.ac.jp/mrcl/2026/12/07/20261218_matlab_seminar/"/>
+        <updated>2026-12-07T05:52:24.000Z</updated>
+        <summary type="html"><![CDATA[【機械学習入門セミナー】MATLABで手軽に機械学習 画像認識、自然言語処理、予測分析など、様々な分野で活用されている機械学習。 本セミナーでは、MATLABを使って機械学習の基礎を学びます。 機械学習の概要説明の後は、 […]
+MATLAB機械学習入門セミナー開催のお知らせ（12/18開催） first appeared on 総合メディアセンター.]]></summary>
+        <author>
+            <name>yatsuko</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[【復旧】Microsoft 365のサービス障害について(11/13発生)]]></title>
         <id>https://www.mrcl.dendai.ac.jp/mrcl/?p=28938</id>
@@ -92,28 +114,6 @@ UNIPAアクセス障害について（復旧済） first appeared on 総合メ�
 図書館システムメンテナンス作業についてのお知らせ first appeared on 総合メディアセンター.]]></summary>
         <author>
             <name>小此木俊宏</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[修了生・卒業生の総合メディアセンター各種サービスの扱いについて]]></title>
-        <id>https://www.mrcl.dendai.ac.jp/mrcl/?p=28103</id>
-        <link href="https://www.mrcl.dendai.ac.jp/mrcl/2026/09/16/202609_graduation/"/>
-        <updated>2026-09-16T02:48:08.000Z</updated>
-        <summary type="html"><![CDATA[修了・卒業予定者 各位 　総合メディアセンターが提供する各種サービスに関して、修了・卒業後の扱い等をお知らせします。利用方法、注意事項等がありますので、必ず詳細を確認するようお願いいたします。 詳細はこちら ⇒修了・卒業 […]
-修了生・卒業生の総合メディアセンター各種サービスの扱いについて first appeared on 総合メディアセンター.]]></summary>
-        <author>
-            <name>yatsuko</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[macOS 27(Golden Gate)へのバージョンアップに関する注意事項]]></title>
-        <id>https://www.mrcl.dendai.ac.jp/mrcl/?p=28256</id>
-        <link href="https://www.mrcl.dendai.ac.jp/mrcl/2026/09/15/macos-27golden-gate%e3%81%b8%e3%81%ae%e3%83%90%e3%83%bc%e3%82%b8%e3%83%a7%e3%83%b3%e3%82%a2%e3%83%83%e3%83%97%e3%81%ab%e9%96%a2%e3%81%99%e3%82%8b%e6%b3%a8%e6%84%8f%e4%ba%8b%e9%a0%85/"/>
-        <updated>2026-09-15T08:36:18.000Z</updated>
-        <summary type="html"><![CDATA[Apple社よりmacOS 27(Golden Gate)のリリースが発表されましたが、リリース直後は以下のセキュリティ製品が正常に動作しない場合がございます。各セキュリティ製品の対応が完了するまで、バージョンアップの延 […]
-macOS 27(Golden Gate)へのバージョンアップに関する注意事項 first appeared on 総合メディアセンター.]]></summary>
-        <author>
-            <name>KanekoManami</name>
         </author>
     </entry>
 </feed>
