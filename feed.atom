@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://s21rd.github.io/tdu-feeds/index.html</id>
     <title>TDU Feeds</title>
-    <updated>2026-12-09T14:01:06.074Z</updated>
+    <updated>2026-12-10T05:23:44.888Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://s21rd.github.io/tdu-feeds/index.html"/>
     <link rel="self" href="https://s21rd.github.io/tdu-feeds/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Microsoft 365の認証方式変更について（12/14～）]]></title>
+        <id>https://www.mrcl.dendai.ac.jp/mrcl/?p=29474</id>
+        <link href="https://www.mrcl.dendai.ac.jp/mrcl/2026/12/10/m365_20261210/"/>
+        <updated>2026-12-10T02:07:16.000Z</updated>
+        <summary type="html"><![CDATA[本学では、各種サービスのセキュリティ強化のため、多要素認証の導入を順次進めています。 2026年12月14日（月）より、本学で提供しているMicrosoft 365の認証方式が変更となり、学外から利用する際に多要素認証が […]
+Microsoft 365の認証方式変更について（12/14～） first appeared on 総合メディアセンター.]]></summary>
+        <author>
+            <name>yatsuko</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[「JSAライブラリサーバ」のリニューアルのお知らせ]]></title>
         <id>https://www.mrcl.dendai.ac.jp/mrcl/?p=29425</id>
@@ -101,17 +112,6 @@ UNIPAアクセス障害について（復旧済） first appeared on 総合メ�
         <updated>2026-09-24T02:22:59.000Z</updated>
         <summary type="html"><![CDATA[本学が契約している電子ジャーナル「IEEE Xplore」を提供するIEEEおよび丸善雄松堂共催によるシンポジウムがオンラインで開催されます。 　このシンポジウムでは東京大学の石井秀明教授にご登壇いただき、その豊富な編 […]
 「IEEE 論文執筆・オープンアクセス シンポジウム」の開催について（10/8） first appeared on 総合メディアセンター.]]></summary>
-        <author>
-            <name>小此木俊宏</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[図書館システムメンテナンス作業についてのお知らせ]]></title>
-        <id>https://www.mrcl.dendai.ac.jp/mrcl/?p=28210</id>
-        <link href="https://www.mrcl.dendai.ac.jp/mrcl/2026/09/17/opacmaintenance-20260912/"/>
-        <updated>2026-09-17T10:39:47.000Z</updated>
-        <summary type="html"><![CDATA[図書館システムの安定した運用およびサービス品質の維持を目的として、クラウド事業者による定期的なメンテナンス作業が実施されます。このため、月1回程度、蔵書検索（WebOPAC）が一時的に利用できない時間帯が発生します。あら […]
-図書館システムメンテナンス作業についてのお知らせ first appeared on 総合メディアセンター.]]></summary>
         <author>
             <name>小此木俊宏</name>
         </author>

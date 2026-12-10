@@ -6,12 +6,22 @@
       "siteUrl": "https://www.mrcl.dendai.ac.jp/mrcl",
       "articles": [
         {
+          "id": "https://www.mrcl.dendai.ac.jp/mrcl/?p=29474",
+          "author": "yatsuko",
+          "description": "本学では、各種サービスのセキュリティ強化のため、多要素認証の導入を順次進めています。 2026年12月14日（月）より、本学で提供しているMicrosoft 365の認証方式が変更となり、学外から利用する際に多要素認証が […]\nMicrosoft 365の認証方式変更について（12/14～） first appeared on 総合メディアセンター.",
+          "link": "https://www.mrcl.dendai.ac.jp/mrcl/2026/12/10/m365_20261210/",
+          "publishedOn": "2026-12-10T02:07:16.000Z",
+          "wordCount": 1322,
+          "title": "Microsoft 365の認証方式変更について（12/14～）",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.mrcl.dendai.ac.jp/mrcl/?p=29425",
           "author": "小此木俊宏",
           "description": "日本規格協会（JSA）が提供する、JIS規格（日本産業規格）をオンライン上で検索・閲覧できるデータベース「JSAライブラリサーバ」は、2026年12月7日に全面リニューアルされ、サービス名称が「JSA Standards […]\n「JSAライブラリサーバ」のリニューアルのお知らせ first appeared on 総合メディアセンター.",
           "link": "https://www.mrcl.dendai.ac.jp/mrcl/2026/12/07/jsa-standards-plus_20261207/",
           "publishedOn": "2026-12-07T07:57:36.000Z",
-          "wordCount": 1313,
+          "wordCount": 1315,
           "title": "「JSAライブラリサーバ」のリニューアルのお知らせ",
           "imageUrl": null
         },
@@ -93,16 +103,6 @@
           "publishedOn": "2026-09-24T02:22:59.000Z",
           "wordCount": 1372,
           "title": "「IEEE 論文執筆・オープンアクセス シンポジウム」の開催について（10/8）",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.mrcl.dendai.ac.jp/mrcl/?p=28210",
-          "author": "小此木俊宏",
-          "description": "図書館システムの安定した運用およびサービス品質の維持を目的として、クラウド事業者による定期的なメンテナンス作業が実施されます。このため、月1回程度、蔵書検索（WebOPAC）が一時的に利用できない時間帯が発生します。あら […]\n図書館システムメンテナンス作業についてのお知らせ first appeared on 総合メディアセンター.",
-          "link": "https://www.mrcl.dendai.ac.jp/mrcl/2026/09/17/opacmaintenance-20260912/",
-          "publishedOn": "2026-09-17T10:39:47.000Z",
-          "wordCount": 1313,
-          "title": "図書館システムメンテナンス作業についてのお知らせ",
           "imageUrl": null
         }
       ]
