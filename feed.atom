@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://s21rd.github.io/tdu-feeds/index.html</id>
     <title>TDU Feeds</title>
-    <updated>2026-12-10T05:23:44.888Z</updated>
+    <updated>2026-12-10T21:44:32.735Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://s21rd.github.io/tdu-feeds/index.html"/>
     <link rel="self" href="https://s21rd.github.io/tdu-feeds/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[プリントシステムメンテナンスについて（12/15）]]></title>
+        <id>https://www.mrcl.dendai.ac.jp/mrcl/?p=29483</id>
+        <link href="https://www.mrcl.dendai.ac.jp/mrcl/2026/12/10/20261215_printsystem/"/>
+        <updated>2026-12-10T08:49:32.000Z</updated>
+        <summary type="html"><![CDATA[以下の日時において、プリントシステムのメンテナンス作業を実施いたします。 ご迷惑をおかけいたしますが、ご理解ご協力をお願い申しあげます。 作業日時 教育研究プリントシステム（複合機・カラー大判）２０２６年１２月１５日（火 […]
+プリントシステムメンテナンスについて（12/15） first appeared on 総合メディアセンター.]]></summary>
+        <author>
+            <name>yatsuko</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Microsoft 365の認証方式変更について（12/14～）]]></title>
         <id>https://www.mrcl.dendai.ac.jp/mrcl/?p=29474</id>
@@ -103,17 +114,6 @@ UNIPAアクセス障害について（復旧済） first appeared on 総合メ�
 教研プリントシステム臨時メンテナンスについて（10/2） first appeared on 総合メディアセンター.]]></summary>
         <author>
             <name>yatsuko</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[「IEEE 論文執筆・オープンアクセス シンポジウム」の開催について（10/8）]]></title>
-        <id>https://www.mrcl.dendai.ac.jp/mrcl/?p=28384</id>
-        <link href="https://www.mrcl.dendai.ac.jp/mrcl/2026/09/24/20261008_ieee-openaccess-symposium/"/>
-        <updated>2026-09-24T02:22:59.000Z</updated>
-        <summary type="html"><![CDATA[本学が契約している電子ジャーナル「IEEE Xplore」を提供するIEEEおよび丸善雄松堂共催によるシンポジウムがオンラインで開催されます。 　このシンポジウムでは東京大学の石井秀明教授にご登壇いただき、その豊富な編 […]
-「IEEE 論文執筆・オープンアクセス シンポジウム」の開催について（10/8） first appeared on 総合メディアセンター.]]></summary>
-        <author>
-            <name>小此木俊宏</name>
         </author>
     </entry>
 </feed>
