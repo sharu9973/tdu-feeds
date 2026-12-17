@@ -6,12 +6,22 @@
       "siteUrl": "https://www.mrcl.dendai.ac.jp/mrcl",
       "articles": [
         {
+          "id": "https://www.mrcl.dendai.ac.jp/mrcl/?p=29528",
+          "author": "m_hasebe",
+          "description": "国内外でサイバー攻撃や情報漏洩が相次いでいる状況を踏まえ、緊急の情報セキュリティ対策として、年末年始およびそれ以降に一部サービスへのアクセスを制限いたします。 詳細はこちら（要認証）をご確認ください。 ご不便をおかけいた […]\n年末年始およびそれ以降の一部サービスアクセス制限について first appeared on 総合メディアセンター.",
+          "link": "https://www.mrcl.dendai.ac.jp/mrcl/2026/12/17/access_restriction/",
+          "publishedOn": "2026-12-17T07:43:34.000Z",
+          "wordCount": 1309,
+          "title": "年末年始およびそれ以降の一部サービスアクセス制限について",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.mrcl.dendai.ac.jp/mrcl/?p=29483",
           "author": "yatsuko",
           "description": "以下の日時において、プリントシステムのメンテナンス作業を実施いたします。 ご迷惑をおかけいたしますが、ご理解ご協力をお願い申しあげます。 作業日時 教育研究プリントシステム（複合機・カラー大判）２０２６年１２月１５日（火 […]\nプリントシステムメンテナンスについて（12/15） first appeared on 総合メディアセンター.",
           "link": "https://www.mrcl.dendai.ac.jp/mrcl/2026/12/10/20261215_printsystem/",
           "publishedOn": "2026-12-10T08:49:32.000Z",
-          "wordCount": 1358,
+          "wordCount": 1359,
           "title": "プリントシステムメンテナンスについて（12/15）",
           "imageUrl": null
         },
@@ -93,16 +103,6 @@
           "publishedOn": "2026-09-25T07:42:23.000Z",
           "wordCount": 1547,
           "title": "【MATLAB入門セミナー】MATLABの基本操作を学ぼう（10/5開催）",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.mrcl.dendai.ac.jp/mrcl/?p=28403",
-          "author": "yatsuko",
-          "description": "以下の日時において、セキュリティ対策に伴うプリントシステムの臨時メンテナンス作業を実施いたします。 今回は、授業への影響をできるだけ抑えるため、休校日に合わせて作業を実施します。 ご迷惑をおかけいたしますが、ご理解ご協力 […]\n教研プリントシステム臨時メンテナンスについて（10/2） first appeared on 総合メディアセンター.",
-          "link": "https://www.mrcl.dendai.ac.jp/mrcl/2026/09/24/202610_printsystem/",
-          "publishedOn": "2026-09-24T12:20:52.000Z",
-          "wordCount": 1356,
-          "title": "教研プリントシステム臨時メンテナンスについて（10/2）",
           "imageUrl": null
         }
       ]

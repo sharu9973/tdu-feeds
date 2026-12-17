@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://s21rd.github.io/tdu-feeds/index.html</id>
     <title>TDU Feeds</title>
-    <updated>2026-12-17T04:10:37.105Z</updated>
+    <updated>2026-12-17T11:23:28.723Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://s21rd.github.io/tdu-feeds/index.html"/>
     <link rel="self" href="https://s21rd.github.io/tdu-feeds/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[年末年始およびそれ以降の一部サービスアクセス制限について]]></title>
+        <id>https://www.mrcl.dendai.ac.jp/mrcl/?p=29528</id>
+        <link href="https://www.mrcl.dendai.ac.jp/mrcl/2026/12/17/access_restriction/"/>
+        <updated>2026-12-17T07:43:34.000Z</updated>
+        <summary type="html"><![CDATA[国内外でサイバー攻撃や情報漏洩が相次いでいる状況を踏まえ、緊急の情報セキュリティ対策として、年末年始およびそれ以降に一部サービスへのアクセスを制限いたします。 詳細はこちら（要認証）をご確認ください。 ご不便をおかけいた […]
+年末年始およびそれ以降の一部サービスアクセス制限について first appeared on 総合メディアセンター.]]></summary>
+        <author>
+            <name>m_hasebe</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[プリントシステムメンテナンスについて（12/15）]]></title>
         <id>https://www.mrcl.dendai.ac.jp/mrcl/?p=29483</id>
@@ -101,17 +112,6 @@ UNIPAアクセス障害について（復旧済） first appeared on 総合メ�
         <updated>2026-09-25T07:42:23.000Z</updated>
         <summary type="html"><![CDATA[MATLABは、国内外の企業や研究機関で幅広く活用されているプログラミング言語です。 　学科によっては、授業で扱う機会が少なく、研究室に配属されてから使い始める学生も少なくありません。実験や実習のデータ整理やグラフ作成 […]
 【MATLAB入門セミナー】MATLABの基本操作を学ぼう（10/5開催） first appeared on 総合メディアセンター.]]></summary>
-        <author>
-            <name>yatsuko</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[教研プリントシステム臨時メンテナンスについて（10/2）]]></title>
-        <id>https://www.mrcl.dendai.ac.jp/mrcl/?p=28403</id>
-        <link href="https://www.mrcl.dendai.ac.jp/mrcl/2026/09/24/202610_printsystem/"/>
-        <updated>2026-09-24T12:20:52.000Z</updated>
-        <summary type="html"><![CDATA[以下の日時において、セキュリティ対策に伴うプリントシステムの臨時メンテナンス作業を実施いたします。 今回は、授業への影響をできるだけ抑えるため、休校日に合わせて作業を実施します。 ご迷惑をおかけいたしますが、ご理解ご協力 […]
-教研プリントシステム臨時メンテナンスについて（10/2） first appeared on 総合メディアセンター.]]></summary>
         <author>
             <name>yatsuko</name>
         </author>
