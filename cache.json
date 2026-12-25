@@ -6,12 +6,22 @@
       "siteUrl": "https://www.mrcl.dendai.ac.jp/mrcl",
       "articles": [
         {
+          "id": "https://www.mrcl.dendai.ac.jp/mrcl/?p=29585",
+          "author": "yatsuko",
+          "description": "セキュリティ対策のため、以下の日時において、プリントシステムのサービスを停止いたします。 ご迷惑をおかけいたしますが、ご理解ご協力をお願い申しあげます。 停止期間 2026年12月26日（土）18:00 ～ 2027年1 […]\n年末年始、プリントシステムのサービス停止について（12/26-1/7） first appeared on 総合メディアセンター.",
+          "link": "https://www.mrcl.dendai.ac.jp/mrcl/2026/12/25/20261225_printsystem/",
+          "publishedOn": "2026-12-25T06:48:08.000Z",
+          "wordCount": 1356,
+          "title": "年末年始、プリントシステムのサービス停止について（12/26-1/7）",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.mrcl.dendai.ac.jp/mrcl/?p=29570",
           "author": "k-iwamoto",
           "description": "ネットワーク機器のメンテナンス作業を行います。 作業中は学内ネットワークの通信が不安定になる場合があります。 ご迷惑をおかけしますが、ご理解・ご協力をお願いいたします。 日　時：　2027年 1月 6日（水）18:00～ […]\nネットワークメンテナンス作業のお知らせ（1/6） first appeared on 総合メディアセンター.",
           "link": "https://www.mrcl.dendai.ac.jp/mrcl/2026/12/23/networkmaintenance-20270106/",
           "publishedOn": "2026-12-23T11:08:18.000Z",
-          "wordCount": 1310,
+          "wordCount": 1311,
           "title": "ネットワークメンテナンス作業のお知らせ（1/6）",
           "imageUrl": null
         },
@@ -93,16 +103,6 @@
           "publishedOn": "2026-11-10T08:30:08.000Z",
           "wordCount": 1363,
           "title": "共通パスワード変更のお願い（11月30日まで）",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.mrcl.dendai.ac.jp/mrcl/?p=28612",
-          "author": "yatsuko",
-          "description": "10月21日（水）、システムの不具合により、UNIPAにログインできない障害が発生しました。 障害内容：システムの不具合により、UNIPAにログインできない状態となっていました。 発生日時：2026年10月21日（水）7 […]\nUNIPAアクセス障害について（復旧済） first appeared on 総合メディアセンター.",
-          "link": "https://www.mrcl.dendai.ac.jp/mrcl/2026/10/21/unipa_261021/",
-          "publishedOn": "2026-10-21T04:09:22.000Z",
-          "wordCount": 1313,
-          "title": "UNIPAアクセス障害について（復旧済）",
           "imageUrl": null
         }
       ]
